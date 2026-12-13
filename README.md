@@ -15,8 +15,7 @@ making it the top-performing market and a priority for retention efforts.
 
 3. Best-selling tracks
 Query: Multi-table JOIN (Track, Album, InvoiceLine)
-The top-selling track was "Balls to the Wall" from the album "Balls to the Wall,"
-priced at $0.99.
+No single track stood out: no track was bought more than twice, and 256 tracks are tied at two purchases.
 
 4. Above-average spending customers
 Query: Subquery
@@ -29,9 +28,7 @@ conversion from signup to purchase across the full customer base.
 
 6. Pricing spread by genre
 Query: MIN/MAX/AVG, GROUP BY
-TV Shows had the highest average track price at $1.99 (93 tracks), while
-Easy Listening had the lowest at $0.99 (24 tracks) — showing genre-based
-pricing tiers rather than uniform pricing across the catalog.
+Pricing has two clear tiers: the 5 video genres (TV Shows, Drama, Sci Fi & Fantasy, Science Fiction, Comedy) are all $1.99, and all 20 music genres are $0.99.
 
 ## Tools used
 SQLite, DB Browser for SQLite
