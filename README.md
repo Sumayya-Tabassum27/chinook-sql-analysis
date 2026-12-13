@@ -20,8 +20,7 @@ priced at $0.99.
 
 4. Above-average spending customers
 Query: Subquery
-59 customers spent more than the average customer total of $49.62, identifying
-a high-value customer segment worth targeting for loyalty or retention offers.
+22 of 59 customers spent more than the average customer total of $39.47, identifying a high-value customer segment worth targeting for loyalty or retention offers.
 
 5. Customers with no purchases
 Query: LEFT JOIN
